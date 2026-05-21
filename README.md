@@ -17,7 +17,6 @@ The application analyzes resumes against job descriptions, extracts skills, perf
 
 🛠️ Tech Stack
 Python
-Streamlit
 LangChain
 Groq API
 Prompt Engineering
@@ -26,7 +25,6 @@ dotenv
 📂 Project Structure
 AI-RESUME-SCREENING-SYSTEM/
 │
-├── app.py
 ├── main.py
 ├── requirements.txt
 ├── .env
@@ -62,9 +60,6 @@ Generate your Groq API key from:
 
 Groq Console
 
-▶️ Run Application
-Streamlit UI
-python -m streamlit run app.py
 🧠 How It Works
 User pastes/upload resume
 User pastes job description
